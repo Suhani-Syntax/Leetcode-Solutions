@@ -26,7 +26,11 @@ public:
                 }
             }
         }
-        vector<vector<int>> ans(st.begin(), st.end());
-        return ans;
+       vector<vector<int>> ans;
+       for (auto it : st)
+       {
+         ans.push_back(it);
+       }
+       return ans;
     }
 };
